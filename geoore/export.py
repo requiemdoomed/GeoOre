@@ -7,7 +7,6 @@ import rasterio
 from rasterio.features import shapes
 from shapely.geometry import Point, shape
 
-
 def raster_to_geotiff(arr, transform, crs, path):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
