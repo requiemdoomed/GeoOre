@@ -1,11 +1,9 @@
 import json
-
 import geopandas as gpd
 import numpy as np
 import pytest
-import rasterio
+import rasterioimport matplotlib.pyplot as plt
 from sklearn.metrics import roc_auc_score
-
 from geoore.export import export_all
 from geoore.grade_model import CLASSES, GradeClassifier, cross_validate, train_and_test
 from geoore.indices import clay_ratio, compute_indices, iron_oxide_ratio, robust_scale
