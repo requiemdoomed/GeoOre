@@ -1,4 +1,3 @@
-"""Command-line entry point: python scripts/run_pipeline.py --out outputs"""
 import argparse
 import json
 import sys
