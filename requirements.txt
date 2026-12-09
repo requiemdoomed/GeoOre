@@ -15,5 +15,4 @@ folium>=0.15
 streamlit>=1.35
 requests>=2.31
 pytest>=8.0
-# Optional, for real satellite data:
-# earthengine-api>=0.1.390
+earthengine-api>=0.1.390
