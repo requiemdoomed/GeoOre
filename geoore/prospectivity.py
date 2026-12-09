@@ -12,7 +12,6 @@ from dataclasses import dataclass
 import numpy as np
 from rasterio.transform import rowcol
 from sklearn.ensemble import RandomForestClassifier
-
 from .indices import compute_indices, robust_scale
 from .terrain import fault_distance, roughness, slope_degrees
 
