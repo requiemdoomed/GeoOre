@@ -1,4 +1,3 @@
-"""Terrain and structural layers."""
 import numpy as np
 from rasterio.features import rasterize
 from scipy.ndimage import distance_transform_edt
