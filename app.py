@@ -4,9 +4,6 @@ import tempfile
 import zipfile
 from pathlib import Path
 
-import numpy as np
-import pandas as pd
-import streamlit as st
 
 from geoore.export import export_all
 from geoore.grade_model import CLASSES, train_and_test
