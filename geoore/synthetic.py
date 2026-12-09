@@ -1,10 +1,3 @@
-"""Reproducible synthetic study area.
-
-Generates a georeferenced multispectral scene (Sentinel-2 style bands), a DEM,
-fault traces and geochemical assay samples so the full pipeline can run
-offline. Hidden ore bodies drive alteration signatures and assay values, which
-lets us check that the model recovers them.
-"""
 from dataclasses import dataclass, field
 
 import numpy as np
