@@ -1,8 +1,6 @@
 """Optional real-data loader using Google Earth Engine.
 
-Requires `pip install earthengine-api` and a one-time `earthengine authenticate`.
-Downloads a cloud-masked Sentinel-2 median composite and SRTM DEM for a bounding
-box, so the same pipeline runs on real ground.
+Requires `pip install earthengine-api` and a one-time `earthengine authenticate`. Downloads a cloud-masked Sentinel-2 median composite and SRTM DEM for a bounding box, so the same pipeline runs on real ground.
 """
 import io
 import zipfile
