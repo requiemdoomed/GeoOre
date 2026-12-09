@@ -10,7 +10,6 @@ from .mapviz import build_map
 from .prospectivity import score_area, top_targets
 from .synthetic import make_scene
 
-
 def run(out_dir="outputs", seed=7, size=200, faults_path=None, samples_path=None):
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
