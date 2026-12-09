@@ -1,9 +1,3 @@
-"""Build the self-contained project page: docs/index.html.
-
-Runs the pipeline, renders every layer as an image, collects real model
-predictions and embeds it all (images, interactive map) into one HTML file,
-so the page works on GitHub Pages and when opened straight from disk.
-"""
 import base64
 import io
 import json
